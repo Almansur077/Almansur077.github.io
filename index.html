@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сессия · тренажёры</title>
+<meta name="description" content="Тренажёры к сессии: Cybersecurity Essentials и китайский Boya 1–10.">
+<meta name="theme-color" content="#101214">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Сессия">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="hub-192.png">
+<link rel="icon" href="hub-192.png">
+<style>
+:root{--bg:#101214;--card:#181b1f;--line:#2a2f35;--fg:#eef1f4;--muted:#98a1ab}
+:root[data-theme="light"]{--bg:#f5f6f8;--card:#fff;--line:#e1e4e8;--fg:#15181c;--muted:#5f6873}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f5f6f8;--card:#fff;--line:#e1e4e8;--fg:#15181c;--muted:#5f6873}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column;align-items:center;padding:calc(40px + env(safe-area-inset-top)) 16px 40px}
+h1{font-size:26px;margin:0 0 4px}
+p{color:var(--muted);margin:0 0 28px;text-align:center}
+.list{display:grid;gap:14px;width:100%;max-width:460px}
+a.app{display:flex;gap:16px;align-items:center;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none;transition:transform .12s,border-color .12s}
+a.app:hover{border-color:var(--muted)}a.app:active{transform:scale(.98)}
+a.app img{width:64px;height:64px;border-radius:15px;flex:0 0 auto}
+a.app b{font-size:19px;display:block}
+a.app span{color:var(--muted);font-size:14px}
+a.app i{margin-left:auto;font-style:normal;color:var(--muted);font-size:22px}
+.foot{margin-top:28px;font-size:12px;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<h1>Сессия</h1>
+<p>Выбери, что готовим сегодня</p>
+<div class="list">
+  <a class="app" href="cyberops-trainer/"><img src="cy-192.png" alt=""><div><b>Кибербез</b><span>Cisco Cybersecurity Essentials · 27 модулей</span></div><i>›</i></a>
+  <a class="app" href="boya-trainer/"><img src="cn-192.png" alt=""><div><b>Китайский</b><span>Boya Chinese 1 · уроки 1–10</span></div><i>›</i></a>
+</div>
+<div class="foot">Оба тренажёра работают без интернета после первого открытия.<br>Прогресс у каждого свой и хранится на этом устройстве.</div>
+<script>
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(function(){});
+</script>
+</body>
+</html>
